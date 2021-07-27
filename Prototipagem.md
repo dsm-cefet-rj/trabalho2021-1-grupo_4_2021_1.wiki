@@ -14,4 +14,4 @@ Aluno, Professor, Turma, Prova, Instituição.
 # Definição dos casos de uso 
 Manutenção de aluno (4 casos de uso - CRUD - Create, Read, Delete e Update), manutenção de professor (4 casos de uso - CRUD - Create, Read, Delete e Update), manutenção de prova (4 casos de uso - CRUD - Create, Read, Delete e Update), manutenção de turma (4 casos de uso - CRUD - Create, Read, Delete e Update) e manutenção de instituição (4 casos de uso - CRUD - Create, Read, Delete e Update), Total:  20 casos de uso.
 
-![Diagrama de Caso de Uso](https://uploaddeimagens.com.br/imagens/6quECTQ)
+![Diagrama de Caso de Uso](https://uploaddeimagens.com.br/images/003/355/427/full/Diagrama_APS_-_P%C3%A1gina_4.png?1627428369)
