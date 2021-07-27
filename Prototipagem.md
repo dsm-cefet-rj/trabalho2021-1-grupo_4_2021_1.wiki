@@ -1,5 +1,5 @@
 # Nome do sistema e declaração de propósito
-### GEPETO - Gerenciador Escolar de Provas e Testes Online 
+GEPETO - Gerenciador Escolar de Provas e Testes Online 
 
 # Business case simplificado
  A educação foi uma das áreas mais afetadas pela pandemia de Covid-19. Por outro lado, é um dos departamentos que respondeu mais rapidamente à necessidade de manter das atividades durante o período de isolamento social. De uma hora para a outra, as aulas presenciais precisaram ser substituídas para a modalidade de ensino à distância (EAD) e os desafios dessa transição temporária são imensos. 
