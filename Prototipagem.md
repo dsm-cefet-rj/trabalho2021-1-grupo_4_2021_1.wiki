@@ -1,5 +1,5 @@
 # Nome do sistema e declaração de propósito
-GEPETO - Gerenciador Escolar de Provas e Testes Online 
+### GEPETO - Gerenciador Escolar de Provas e Testes Online 
 
 # Business case simplificado
  A educação foi uma das áreas mais afetadas pela pandemia de Covid-19. Por outro lado, é um dos departamentos que respondeu mais rapidamente à necessidade de manter das atividades durante o período de isolamento social. De uma hora para a outra, as aulas presenciais precisaram ser substituídas para a modalidade de ensino à distância (EAD) e os desafios dessa transição temporária são imensos. 
@@ -14,4 +14,5 @@ Aluno, Professor, Turma, Prova, Instituição.
 # Definição dos casos de uso 
 Manutenção de aluno (4 casos de uso - CRUD - Create, Read, Delete e Update), manutenção de professor (4 casos de uso - CRUD - Create, Read, Delete e Update), manutenção de prova (4 casos de uso - CRUD - Create, Read, Delete e Update), manutenção de turma (4 casos de uso - CRUD - Create, Read, Delete e Update) e manutenção de instituição (4 casos de uso - CRUD - Create, Read, Delete e Update), Total:  20 casos de uso.
 
+# Diagrama de Caso de Uso
 ![Diagrama de Caso de Uso](https://uploaddeimagens.com.br/images/003/355/427/full/Diagrama_APS_-_P%C3%A1gina_4.png?1627428369)
