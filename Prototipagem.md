@@ -16,3 +16,6 @@ Manutenção de aluno (4 casos de uso - CRUD - Create, Read, Delete e Update), m
 
 # Diagrama de Caso de Uso
 ![Diagrama de Caso de Uso](https://uploaddeimagens.com.br/images/003/355/433/full/Diagrama_APS_-_P%C3%A1gina_4_%281%29.png?1627428905)
+
+# Telas do Processo de Negócio Principal
+[Arquivo em PDF](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo_4_2021_1/raw/master/GEPETO_Telas.pdf)
