@@ -7,7 +7,7 @@
 # Prioridade dos Requisitos
 No software GEPETO, a manutenção da prova é a principal funcionalidade agregar valor. Porém, são necessárias a criação, alteração exclusão dos usuários: Professores e Alunos, e assim a relação entre eles (manutenção de turmas). Por último, a instituição não tem prioridade, pois pode ser feita por nós, direto na base de dados.
 
-Manutenção de Prova – Prioridade 1
-Manutenção de Professor – Prioridade 2
-Manutenção de Aluno – Prioridade 2
-Manutenção de Turma – Prioridade 3
+* Manutenção de Prova – Prioridade 1
+* Manutenção de Professor – Prioridade 2
+* Manutenção de Aluno – Prioridade 2
+* Manutenção de Turma – Prioridade 3
