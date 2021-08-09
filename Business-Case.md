@@ -55,3 +55,4 @@ Por fim, levamos em conta 4 meses de desenvolvimento do projeto sendo o período
 ### Conclusão
 
 Portanto, pode-se perceber que o Índice benefício-custo é de R$ -0,10 para o período de 24 meses e que o projeto dará retorno exatamente após os 24 meses sendo esse retorno de R$ 9.503,13. Além disso, é possível perceber que no período de rematrícula o custo de aquisição pro cliente é R$ 400,00 e no meio do período letivo é R$ 800,00. Por fim, o lifetime value no período de rematrícula é de R$ 200,00 ou 20 meses e no meio do semestre R$ 300,30 ou 30,03 meses.
+
