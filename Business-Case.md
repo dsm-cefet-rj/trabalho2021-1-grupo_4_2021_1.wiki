@@ -25,7 +25,7 @@ Para calcular e estimar a viabilidade do projeto, supomos dois cenários que ir�
 
 Além disso, chegamos a mais alguns números que utilizamos como base para calcular a viabilidade do projeto sendo eles: O valor de R$ 10,00 pro aluno, uma vez que a plataforma Microsoft Teams cobra R$ 28,60 no seu plano Basic que contem diversas funcionalidades a mais; levando em conta os alunos por instituições o número é bastante diferente em razão das instituições temos o CEFET que todo ano entram 1.090 vagas anualmente para a graduação sendo em media 5.450 aluno da graduação mas em contra partida temos cursinhos que tem anualmente 30 alunos. Portanto, utilizamos como base o numero 150 alunos por instituições; consideramos algumas despesas como salário de programadores e de gerencia sendo R$ 3.000,00 e o gasto de marketing de R$ 1.500,00 mensais a partir do segundo mês, outro gasto acrescido nesse mês foi a hospedagem com R$ 24.00 mensais e um investimento inicial de R$ 10.000,00 para fins diversos como compra de computadores e demais ações.
 
-Por fim, levamos em conta 4 meses de desenvolvimento do projeto sendo o período letivo que está no calendário do CEFET.
+Por fim, levamos em conta 4 meses de desenvolvimento do projeto sendo o período letivo que está no calendário do CEFET. [Planilha completa aqui.](https://cefetrjbr-my.sharepoint.com/:x:/g/personal/13254859774_cefet-rj_br/EfKJRjHef-FCi8yV5y6iSokBSK-p_JbSJgrHyd4YvryQ8A?e=BALXQe)
 
 
 
