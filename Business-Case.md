@@ -13,11 +13,17 @@ O projeto terá um déficit nas suas rendas nos primeiros meses, boa parte disso
 
 ## Benefícios
 
+### Para o consumidor
+O sistema GEPETO busca facilitar a organização e execução de avaliações dos alunos das instituições, gerando também a praticidade na hora do professor executar as correções. Gerando assim uma otimização de tempo e organização para toda a instituição.
+
+### Para a entrada no mercado
+Não é necessário um investimento inicial de grande valor. O sistema possui como público alvo as instituições educacionais, por ser um grupo específico, há a possibilidade de fazer um marketing muito eficiente. Como essas instituições normalmente possuem muitos alunos (com base nos exemplos do CEFET e cursos preparatórios para vestibular), o contrato com um único cliente já garante um grande fluxo financeiro.
+
 ## Análise do Projeto
 
 Para calcular e estimar a viabilidade do projeto, supomos dois cenários que irão se repetir no mercado que a empresa atua, sendo o primeiro o período de rematrícula das instituições, ou seja, a entrada de clientes será maior uma vez que, as instituições estão fazendo o planejamento para o seu período letivo e aliado a isso o churn rate será maior também já que o planejamento das instituições pode mudar de um período para outro, sendo os números: 3,75 e 5% respectivamente. Segundamente, temos que levar em conta o meio do período letivo, no qual a quantidade de cliente entrando será menor, já que todas as instituições já fizeram o planejamento de suas atividades, em consequência disso o churn rate será menor também, chegando assim aos números: 1.875 e 3,33% respectivamente.
 
-Além disso, chegamos a mais alguns números que utilizamos como base para calcular a viabilidade do projeto sendo eles: O valor de R$ 10,00 pro aluno, uma vez que a plataforma Microsoft Teams cobra R$ 28,60 no seu plano Basic que contem diversas funcionalidades a mais; levando em conta os alunos por instituições o número é bastante diferente em razão das instituições temos o CEFET que todo ano entram 1.090 vagas anualmente para a graduação sendo em media 5.450 aluno da graduação mas em contra partida temos cursinhos que tem anualmente 30 alunos. Portanto, utilizamos como base o numero 150 alunos pro instituições; consideramos algumas despesas como salário de programadores e de gerencia sendo R$ 3.000,00 e o gasto de marketing de R$ 1.500,00 mensais a partir do segundo mês, outro gasto acrescido nesse mês foi a hospedagem com R$ 24.00 mensais e um investimento inicial de R$ 10.000,00 para fins diversos como compra de computadores e demais ações.
+Além disso, chegamos a mais alguns números que utilizamos como base para calcular a viabilidade do projeto sendo eles: O valor de R$ 10,00 pro aluno, uma vez que a plataforma Microsoft Teams cobra R$ 28,60 no seu plano Basic que contem diversas funcionalidades a mais; levando em conta os alunos por instituições o número é bastante diferente em razão das instituições temos o CEFET que todo ano entram 1.090 vagas anualmente para a graduação sendo em media 5.450 aluno da graduação mas em contra partida temos cursinhos que tem anualmente 30 alunos. Portanto, utilizamos como base o numero 150 alunos por instituições; consideramos algumas despesas como salário de programadores e de gerencia sendo R$ 3.000,00 e o gasto de marketing de R$ 1.500,00 mensais a partir do segundo mês, outro gasto acrescido nesse mês foi a hospedagem com R$ 24.00 mensais e um investimento inicial de R$ 10.000,00 para fins diversos como compra de computadores e demais ações.
 
 Por fim, levamos em conta 4 meses de desenvolvimento do projeto sendo o período letivo que está no calendário do CEFET.
 
