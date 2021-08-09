@@ -6,7 +6,7 @@
 Evidentemente todo o mudo sofreu com a pandemia do covid-19 e muitas instituições tiveram que se reinventar rapidamente para que os alunos não ficassem parados. Logo, surgiu uma demanda muito alta pelas plataformas nas quais os alunos e professores pudessem interagir. Contudo, estamos em um momento no qual 48,5% da população brasileira já recebeu a primeira dose da vacina, ou seja, estamos no final da pandemia e o “time” do projeto pode não ser o ideal.
 
 ### Concorrência
-O projeto deseja entrar em um mercado no qual já existem gigantes empresas consolidadas, como por exemplo, Microsoft Teams, Google Meet, Moodle e Zoom. Portanto, o Gepeto terá muitos problemas para adquirir usuários no mercado.
+O projeto deseja entrar em um mercado no qual já existem gigantes empresas consolidadas, como por exemplo, Microsoft Teams, Google Forms/Meet e Moodle. Portanto, o Gepeto terá muitos problemas para adquirir usuários no mercado.
 
 ### Ausência de retorno dos investimentos a curto e médio prazo
 O projeto terá um déficit nas suas rendas nos primeiros meses, boa parte disso devido a um mercado muito bem estruturado no qual grandes instituições ficaram com o receio de investir em um projeto recente.
