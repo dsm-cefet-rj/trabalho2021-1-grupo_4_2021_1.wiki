@@ -21,44 +21,44 @@ Não é necessário um investimento inicial de grande valor. O sistema possui co
 
 ## Análise do Projeto
 
-Para calcular e estimar a viabilidade do projeto, supomos dois cenários que irão se repetir no mercado que a empresa atua, sendo o primeiro o período de rematrícula das instituições, ou seja, a entrada de clientes será maior uma vez que, as instituições estão fazendo o planejamento para o seu período letivo e aliado a isso o churn rate será maior também já que o planejamento das instituições pode mudar de um período para outro, sendo os números: 3,75 e 5% respectivamente. Segundamente, temos que levar em conta o meio do período letivo, no qual a quantidade de cliente entrando será menor, já que todas as instituições já fizeram o planejamento de suas atividades, em consequência disso o churn rate será menor também, chegando assim aos números: 1.875 e 3,33% respectivamente.
+Para calcular e estimar a viabilidade do projeto, supomos dois cenários que irão se repetir no mercado que a empresa atua, sendo o primeiro o período de rematrícula das instituições, ou seja, a entrada de clientes será maior uma vez que, as instituições estão fazendo o planejamento para o seu período letivo e aliado a isso o churn rate será maior também já que o planejamento das instituições pode mudar de um período para outro, sendo os números: 3,75  e 5% respectivamente. Segundamente, temos que levar em conta o meio do período letivo, no qual a quantidade de cliente entrando será menor, já que todas as instituições já fizeram o planejamento de suas atividades, em consequência disso o churn rate será menor também, chegando assim aos números: 1.875 e 3,33% respectivamente.
 
-Além disso, chegamos a mais alguns números que utilizamos como base para calcular a viabilidade do projeto sendo eles: O valor de R$ 10,00 pro aluno, uma vez que a plataforma Microsoft Teams cobra R$ 28,60 no seu plano Basic que contem diversas funcionalidades a mais; levando em conta os alunos por instituições o número é bastante diferente em razão das instituições temos o CEFET que todo ano entram 1.090 vagas anualmente para a graduação sendo em media 5.450 aluno da graduação mas em contra partida temos cursinhos que tem anualmente 30 alunos. Portanto, utilizamos como base o numero 150 alunos por instituições; consideramos algumas despesas como salário de programadores e de gerencia sendo R$ 3.000,00 e o gasto de marketing de R$ 1.500,00 mensais a partir do segundo mês, outro gasto acrescido nesse mês foi a hospedagem com R$ 24.00 mensais e um investimento inicial de R$ 10.000,00 para fins diversos como compra de computadores e demais ações.
+Além disso, chegamos a mais alguns números que utilizamos como base para calcular a viabilidade do projeto sendo eles: O valor de R$ 10,00 pro aluno, uma vez que a plataforma Microsoft Teams cobra R$ 28,60 no seu plano Basic que contem diversas funcionalidades a mais; levando em conta os alunos por instituições o número é bastante diferente em razão das instituições temos o CEFET que todo ano entram 1.090 vagas anualmente para a graduação sendo em media 5.450 aluno da graduação mas em contra partida temos cursinhos que tem anualmente 30 alunos. Portanto, utilizamos como base o numero 150 alunos por instituições; consideramos algumas despesas como salário de programadores sendo R$ 1050,00 considerando 14 horas semanais (4 programadores) e de gerencia sendo R$ 900,00 considerando 12 horas semanais (4 gerentes) e o gasto de marketing de R$ 1.500,00 mensais a partir do segundo mês, outro gasto acrescido nesse mês foi a hospedagem com R$ 24.00 mensais e um investimento inicial de R$ 60.000,00 para fins de gastos iniciais até que a empresa comece a se pagar.
 
-Por fim, levamos em conta 4 meses de desenvolvimento do projeto sendo o período letivo que está no calendário do CEFET. [Planilha completa aqui.](https://cefetrjbr-my.sharepoint.com/:x:/g/personal/13254859774_cefet-rj_br/EfKJRjHef-FCi8yV5y6iSokBSK-p_JbSJgrHyd4YvryQ8A?e=BALXQe)
-
-
+Por fim, levamos em conta 4 meses de desenvolvimento do projeto sendo o período letivo que está no calendário do CEFET. [Planilha com informações detalhadas aqui.](https://docs.google.com/spreadsheets/d/1kLAdxvKoniPvGyVAU4Ma_CVc8Ynnao4H/edit?usp=sharing&ouid=106835204418838276108&rtpof=true&sd=true)
 
 
-| Período |  VP (Receita)  | VP (Despesas) | VPL | Retorno |
-| ------- | -------------- | ------------- | --- | ------- |
-|  0 | R$ 0,00 | R$ 0,00 | R$ 0,00 | R$ 0,00 |
-|  1 | R$ 0,00 | R$ 23.915,30 | -R$ 23.915,30 | -R$ 24.000,00 |
-|  2 | R$ 0,00 | R$ 23.830,90 | -R$ 23.830,90 | -R$ 48.000,00 |
-|  3 | R$ 0,00 | R$ 25.254,72 | -R$ 25.254,72 | -R$ 73.524,00 |
-|  4 | R$ 0,00 | R$ 25.165,59 | -R$ 25.165,59 | -R$ 99.048,00 |
-|  5 | R$ 1.473,72 | R$ 25.076,78 | -R$ 23.603,06 | -R$ 123.072,00 |
-|  6 | R$ 6.626,68 | R$ 24.988,28 | -R$ 18.361,59 | -R$ 141.827,25 |
-|  7 | R$ 11.486,26 | R$ 24.900,09 | -R$ 13.413,83 | -R$ 155.577,19 |
-|  8 | R$ 13.707,60 | R$ 24.812,21 | -R$ 11.104,61 | -R$ 167.000,36 |
-|  9 | R$ 15.838,07 | R$ 24.724,64 | -R$ 8.886,58 | -R$ 176.174,24 |
-|  10 | R$ 17.881,03 | R$ 24.637,39 | -R$ 6.756,36 | -R$ 183.173,74 |
-|  11 | R$ 22.066,95 | R$ 24.550,44 | -R$ 2.483,49 | -R$ 185.755,71 |
-|  12 | R$ 26.011,40 | R$ 24.463,79 | R$ 1.547,60 | -R$ 184.141,04 |
-|  13 | R$ 27.653,19 | R$ 24.377,46 |  R$ 3.275,73 | -R$ 180.711,24 |
-|  14 | R$ 29.225,55 | R$ 24.291,43 |  R$ 4.934,12 | -R$ 175.526,76 |
-|  15 | R$ 30.731,04 | R$ 24.205,70 |  R$ 6.525,35 | -R$ 168.646,02 |
-|  16 | R$ 32.172,17 | R$ 24.120,27 |  R$ 8.051,90 | -R$ 160.125,52 |
-|  17 | R$ 35.487,74 | R$ 24.035,15 |  R$ 11.452,60 | -R$ 147.963,50 |
-|  18 | R$ 38.608,66 | R$ 23.950,32 |  R$ 14.658,34 | -R$ 132.342,02 |
-|  19 | R$ 41.545,37 | R$ 23.865,80 |  R$ 17.679,57 | -R$ 113.434,07 |
-|  20 | R$ 42.553,41 | R$ 23.781,57 |  R$ 18.771,84 | -R$ 93.286,86 |
-|  21 | R$ 43.515,50 | R$ 23.697,64 |  R$ 19.817,86 | -R$ 71.941,66  |
-|  22 | R$ 46.137,70 | R$ 23.614,01 |  R$ 22.523,69 | -R$ 47.596,17 |
-|  23 | R$ 48.602,55 | R$ 23.530,67 |  R$ 25.071,88 | -R$ 20.400,40 |
-|  24 | R$ 50.918,51 | R$ 23.447,63 |  R$ 27.470,88 | R$ 9.503,13 |
+
+
+| Período |  VP (Receita)   | VP (Despesas) | VPL           | Retorno         |
+| ------- | --------------  | ------------- | ------------- | -------------   |
+|  0      | R$ 0,00         | R$ 7.800,00   | -R$ 7.800,00  | -R$  7.800,00   |
+|  1      | R$ 0,00         | R$ 7.772,47   | -R$ 7.772,47  | -R$  15.600,00  |
+|  2      | R$ 0,00         | R$ 7.745,04   | -R$ 7.745,04  | -R$  23.400,00  |
+|  3      | R$ 0,00         | R$ 9.225,63   | -R$ 9.225,63  | -R$  32.724,00  |
+|  4      | R$ 0,00         | R$ 9.193,07   | -R$ 9.193,07  | -R$  42.048,00  |
+|  5      | R$ 1.473,72     | R$ 9.160,63   | -R$ 7.686,91  | -R$  49.872,00  |
+|  6      | R$ 6.626,68     | R$ 9.128,30   | -R$ 2.501,62  | -R$  52.427,25  |
+|  7      | R$ 11.486,26    | R$ 9.096,08   | R$ 2.390,17   | -R$  49.977,19  |
+|  8      | R$ 13.707,60    | R$ 9.063,98   | R$ 4.643,62   | -R$  45.200,36  |
+|  9      | R$ 15.838,07    | R$ 9.031,99   | R$ 6.806,07   | -R$  38.174,24  |
+|  10     | R$ 17.881,03    | R$ 9.000,12   | R$ 8.880,91   | -R$  28.973,74  |
+|  11     | R$ 22.066,95    | R$ 8.968,35   | R$ 13.098,59  | -R$  15.355,71  |
+|  12     | R$ 26.011,40    | R$ 8.936,70   | R$ 17.074,70  |  R$  2.458,96   |
+|  13     | R$ 27.653,19    | R$ 8.905,16   | R$ 18.748,03  |  R$  22.088,76  |
+|  14     | R$ 29.225,55    | R$ 8.873,74   | R$ 20.351,81  |  R$  43.473,24  |
+|  15     | R$ 30.731,04    | R$ 8.842,42   | R$ 21.888,63  |  R$  66.553,98  |
+|  16     | R$ 32.172,17    | R$ 8.811,21   | R$ 23.360,96  |  R$  91.274,48  |
+|  17     | R$ 35.487,74    | R$ 8.780,12   | R$ 26.707,63  |  R$  119.636,50 |
+|  18     | R$ 38.608,66    | R$ 8.749,13   | R$ 29.859,53  |  R$  151.457,98 |
+|  19     | R$ 41.545,37    | R$ 8.718,25   | R$ 32.827,11  |  R$  186.565,93 |
+|  20     | R$ 42.553,41    | R$ 8.687,49   | R$ 33.865,92  |  R$  222.913,14 |
+|  21     | R$ 43.515,50    | R$ 8.656,83   | R$ 34.858,67  |  R$  260.458,34 |
+|  22     | R$ 46.137,70    | R$ 8.626,27   | R$ 37.511,43  |  R$  301.003,83 |
+|  23     | R$ 48.602,55    | R$ 8.595,83   | R$ 40.006,72  |  R$  344.399,60 |
+|  24     | R$ 50.918,51    | R$ 8.565,49   | R$ 42.353,02  |  R$  390.503,13 |
+ 
 
 ### Conclusão
 
-Portanto, pode-se perceber que o Índice benefício-custo é de R$ -0,10 para o período de 24 meses e que o projeto dará retorno exatamente após os 24 meses sendo esse retorno de R$ 9.503,13. Além disso, é possível perceber que no período de rematrícula o custo de aquisição pro cliente é R$ 400,00 e no meio do período letivo é R$ 800,00. Por fim, o lifetime value no período de rematrícula é de R$ 200,00 ou 20 meses e no meio do semestre R$ 300,30 ou 30,03 meses.
-
+Portanto, pode-se perceber que o Índice benefício-custo é de R$ 6,06 para o período de 24 meses e que o projeto dará retorno a partir do 13º mês sendo no valor de R$ 2.458,96. Além disso, é possível perceber que no período de rematrícula o custo de aquisição pro cliente é R$ 400,00 e no meio do período letivo é R$ 800,00. Por fim, o lifetime value é de R$ 270,00 considerando a permanência média dos alunos de 27 meses no sistema.
