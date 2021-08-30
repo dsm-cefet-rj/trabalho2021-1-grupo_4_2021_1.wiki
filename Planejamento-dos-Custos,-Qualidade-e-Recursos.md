@@ -8,7 +8,7 @@ O projeto possuirá três métodos para a garantia de qualidade, sendo elas insp
 * ### Report de bugs:
 	Haverá a possibilidade do usuário reportar algum bug ou mal funcionamento encontrado no sistema, através dos meio de contato disponibilizado no site.
 
-## Recursos
+# Recursos
 ### Humanos:
 * Membros de Gerências de projetos de TI: 4 Pessoas.
 * Membros de Programação de Software para Web: 3 Pessoas.
@@ -26,3 +26,6 @@ Obs: caso algum membro esteja com déficit em algum recurso físico avisar os de
 * Ferramenta de edição de arquivos em conjunto (Google Docs Editors) - Grátis
 * Plataforma de criação e compartilhamento de gráficos e diagramas (LucidChart) - Grátis.
 
+### Estrutura Analítica dos Recursos (EAR)
+
+![Estrutura Analítica dos Recursos](https://cdn.discordapp.com/attachments/872241380527861794/881716726843211816/MicrosoftTeams-image_1.png)
