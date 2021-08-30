@@ -3,6 +3,11 @@ A planilha com o orçamento completo do projeto está no link: [Clique aqui](htt
 
 ![Orçamento](https://cdn.discordapp.com/attachments/872241380527861794/881730599084232744/unknown.png)
 
+* ### Considerações para definição do valor da reserva de contingência:
+   Considerando que os membros do projeto terão entre 10h a 15h para se dedicarem ao projeto semanalmente, supomos que eles vão trabalhar por semana 12 horas e 30 minutos e caso ocorra algum problema no andamento do projeto, os membros, tendo em vista a resolução do contratempo terão que trabalhar todas as 15 horas que eles possuem disponíveis para se dedicarem a realização do trabalho sem sacrificar os demais projetos pessoais e vida pessoal. 
+
+   Portanto, calculamos uma reserva de contingência cobrindo as horas nas quais os membros podem trabalhar integralmente as 15 horas que os mesmo possuem para se dedicar ao GEPETO.
+
 # Qualidade
 O projeto possuirá três métodos para a garantia de qualidade, sendo elas inspeções e testes, verificação e validação das entregas semanais das funcionalidades (com revisão do Professor) e o reporte de bugs encontrados pelo usuário final.
 
