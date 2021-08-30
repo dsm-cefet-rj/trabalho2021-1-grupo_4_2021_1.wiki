@@ -1,6 +1,8 @@
 # Qualidade
 O projeto possuirá três métodos para a garantia de qualidade, sendo elas inspeções e testes, verificação e validação das entregas semanais das funcionalidades (com revisão do Professor) e o reporte de bugs encontrados pelo usuário final.
 
+![Orçamento](https://cdn.discordapp.com/attachments/872241380527861794/881730599084232744/unknown.png)
+
 * ### Inspeções e Testes:
 	Nas inspeções e testes, os membros do Projeto GEPETO terão que testar e/ou avaliar as tarefas realizadas semanalmente no caso das Tarefas de PSW as inspeções serão feitas antes da quarta-feira de cada semana, tendo em vista, caso tenha algum erro e/ou seja necessário realizar alguma alteração os membros terão tempo para realizar a alteração. E no caso de GPTI as inspeções serão feitas antes de segunda-feira de cada semana, tendo em vista o mesmo objetivo.
 * ### Relatório Semanais:
