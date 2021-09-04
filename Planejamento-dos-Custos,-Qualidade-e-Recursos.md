@@ -9,15 +9,12 @@ A planilha com o orçamento completo do projeto está no link: [Clique aqui](htt
    Portanto, calculamos uma reserva de contingência cobrindo as horas nas quais os membros podem trabalhar integralmente as 15 horas que os mesmo possuem para se dedicar ao GEPETO.
 
 # Qualidade
-O projeto possuirá três métodos para a garantia de qualidade, sendo elas inspeções e testes, verificação e validação das entregas semanais das funcionalidades (com revisão do Professor) e o reporte de bugs encontrados pelo usuário final.
+O projeto possuirá dois métodos para a garantia de qualidade, sendo elas modern review e verificação e validação das entregas semanais das funcionalidades (com revisão do Professor).
 
-* ### Inspeções e Testes:
-	Nas inspeções e testes, os membros do Projeto GEPETO terão que testar e/ou avaliar as tarefas realizadas semanalmente no caso das Tarefas de PSW as inspeções serão feitas antes da quarta-feira de cada semana, tendo em vista, caso tenha algum erro e/ou seja necessário realizar alguma alteração os membros terão tempo para realizar a alteração. E no caso de GPTI as inspeções serão feitas antes de segunda-feira de cada semana, tendo em vista o mesmo objetivo.
+* ### Modern Review:
+	No modern review, os membros do Projeto GEPETO terão que avaliar as tarefas realizadas semanalmente, no caso das Tarefas de PSW os reviews serão feitos antes da quarta-feira de cada semana, tendo em vista, caso tenha algum erro e/ou seja necessário realizar alguma alteração os membros terão tempo para realizar a alteração. E no caso de GPTI os reviews serão feitos antes de segunda-feira de cada semana, tendo em vista o mesmo objetivo.
 * ### Relatório Semanais:
 	Os membros do Projeto que atuam na área de Programação de Software para Web, deverão fornecer para os demais membros do GEPETO no Canal do Microsoft Teams referente ao projeto, as observações do Professor, do CEFET,  Diego Silveira Mendonca. Para que assim, seja elaborado as ações e correções das áreas pontuadas pelo professor.
-* ### Report de bugs:
-	Haverá a possibilidade do usuário reportar algum bug ou mal funcionamento encontrado no sistema, através dos meio de contato disponibilizado no site.
-
 # Recursos
 ### Humanos:
 * Membros de Gerências de projetos de TI: 4 Pessoas.
