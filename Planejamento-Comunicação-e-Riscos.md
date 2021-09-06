@@ -9,6 +9,8 @@ Neste documento, ficam registradas as principais formas de comunicação entre o
 ### EAR
 ![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884491544533532692/unknown.png)
 
+![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884497474457337876/unknown.png)
+
 ### Definição de Probabilidade e Impacto
 ![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884492107711131668/unknown.png)
 
