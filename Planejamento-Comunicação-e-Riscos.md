@@ -18,7 +18,7 @@ Neste documento, ficam registradas as principais formas de comunicação entre o
 ![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884492455670579230/unknown.png)
 
 ### Análise Quantitativa dos Riscos
-![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884493249757212762/unknown.png)
+![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884546167948578866/Screenshot_393.png)
 
 ![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884493423397208094/unknown.png)
 
