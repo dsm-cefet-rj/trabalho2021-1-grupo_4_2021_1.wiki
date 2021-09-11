@@ -20,6 +20,9 @@ Neste documento, ficam registradas as principais formas de comunicação entre o
 ### Análise Quantitativa dos Riscos
 ![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884546167948578866/Screenshot_393.png)
 
+>Para o cálculo dos riscos 2, 3, 5, 6 foi realizado a multiplicação do tempo de atraso do projeto com o custo homem/hora (R$ 18,75). 
+>No risco 4 foi realizado a multiplicação do atraso gerado no projeto com o custo de homem/hora (R$ 18,75) vezes os 4 membros que trabalharão na conclusão da entrega atrasada.
+
 ![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884548151808245780/unknown.png)
 
 ![legenda da imagem](https://media.discordapp.net/attachments/872241380527861794/884548222297714688/unknown.png)
