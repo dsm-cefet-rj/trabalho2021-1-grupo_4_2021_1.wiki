@@ -1,6 +1,8 @@
 # Orçamento
 A planilha com o orçamento completo do projeto está no link: [Clique aqui](https://docs.google.com/spreadsheets/d/1rhsgIbbNvCHxOyEtjB6YsLh0RmcXLT9w/edit?usp=sharing&ouid=106835204418838276108&rtpof=true&sd=true)
 
+![Desenvolvimento](https://media.discordapp.net/attachments/872241380527861794/887082552488231003/unknown.png)
+
 ![Orçamento](https://media.discordapp.net/attachments/872241380527861794/887081909509832714/unknown.png)
 
 * ### Considerações para definição do valor da reserva de contingência:
