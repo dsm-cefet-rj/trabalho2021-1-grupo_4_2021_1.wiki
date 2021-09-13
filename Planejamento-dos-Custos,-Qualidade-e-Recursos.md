@@ -1,7 +1,7 @@
 # Orçamento
 A planilha com o orçamento completo do projeto está no link: [Clique aqui](https://docs.google.com/spreadsheets/d/1rhsgIbbNvCHxOyEtjB6YsLh0RmcXLT9w/edit?usp=sharing&ouid=106835204418838276108&rtpof=true&sd=true)
 
-![Orçamento](https://cdn.discordapp.com/attachments/872241380527861794/881730599084232744/unknown.png)
+![Orçamento](https://media.discordapp.net/attachments/872241380527861794/887081689552130088/unknown.png)
 
 * ### Considerações para definição do valor da reserva de contingência:
    Considerando que os membros do projeto terão entre 10h a 15h para se dedicarem ao projeto semanalmente, supomos que eles vão trabalhar por semana 12 horas e 30 minutos e caso ocorra algum problema no andamento do projeto, os membros, tendo em vista a resolução do contratempo terão que trabalhar todas as 15 horas que eles possuem disponíveis para se dedicarem a realização do trabalho sem sacrificar os demais projetos pessoais e vida pessoal. 
