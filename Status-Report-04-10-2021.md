@@ -20,7 +20,7 @@ Um integrante está atualmente com problemas de saúde, assim, apresentando maio
 
 * Ambas as equipes utilizaram o WhatsApp para comunicações simples e diretas, com o objetivo de agilizar o diálogo.
 
-## Modern Review
+#  Modern Review
 
 ### PSW
 
