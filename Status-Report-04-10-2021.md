@@ -20,7 +20,9 @@ Um integrante está atualmente com problemas de saúde, assim, apresentando maio
 
 * Ambas as equipes utilizaram o WhatsApp para comunicações simples e diretas, com o objetivo de agilizar o diálogo.
 
-#  Modern Review
+#  Report Semanal da Qualidade
+
+## Modern Review
 
 ### PSW
 
@@ -29,6 +31,10 @@ Um integrante está atualmente com problemas de saúde, assim, apresentando maio
 ### GPTI
 
 ![Modern Review GPTI](https://cdn.discordapp.com/attachments/872241380527861794/894671762292363334/unknown.png)
+
+## Relatório Semanal 
+
+Sobre o feedback do professor Diogo do dia 29/09/2021: No dia 03/10 foi informado no canal do Teams as situações das entregas na aula de PSW referente ao dia 29/09. Visto que, o professor está esperando a entrega das tarefas do grupo de Gerencia para disponibilizar o feedback do Grupo 4 de PSW. Logo, a informação foi adquirida pelas anotações dos membros de PSW, utilizando das falas do professor durante a aula.
 
 # Status Report
 
