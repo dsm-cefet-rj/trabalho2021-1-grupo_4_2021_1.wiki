@@ -30,9 +30,9 @@ Um integrante está atualmente com problemas de saúde, assim, apresentando maio
 
 ## Contas 
 
-![Contas](https://media.discordapp.net/attachments/872241380527861794/894665563773739048/calcV3.jpg?width=882&height=208)
+![Contas](https://cdn.discordapp.com/attachments/872241380527861794/894665563773739048/calcV3.jpg)
 
-[Contas em Tela Cheia](https://media.discordapp.net/attachments/872241380527861794/894665563773739048/calcV3.jpg?width=882&height=208)
+[Contas em Tela Cheia](https://cdn.discordapp.com/attachments/872241380527861794/894665563773739048/calcV3.jpg)
 
 ### Resultados / Índices
 ![Resultados](https://media.discordapp.net/attachments/872241380527861794/894667137724076042/unknown.png)
