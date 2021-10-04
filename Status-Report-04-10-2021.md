@@ -20,6 +20,16 @@ Um integrante está atualmente com problemas de saúde, assim, apresentando maio
 
 * Ambas as equipes utilizaram o WhatsApp para comunicações simples e diretas, com o objetivo de agilizar o diálogo.
 
+## Modern Review
+
+### PSW
+
+![Modern Review PSW](https://cdn.discordapp.com/attachments/872241380527861794/894671490400792586/unknown.png)
+
+### GPTI
+
+![Modern Review GPTI](https://cdn.discordapp.com/attachments/872241380527861794/894671762292363334/unknown.png)
+
 # Status Report
 
 [Link para a Planilha ](https://docs.google.com/spreadsheets/d/1LuarK0KBxow1kCLviqABXeCtOhzVlRC_/edit#gid=1314970515)
