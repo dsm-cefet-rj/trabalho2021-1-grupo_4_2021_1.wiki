@@ -21,6 +21,6 @@ Ambas as equipes utilizaram o WhatsApp para comunicações simples e diretas, co
 
 # Status Report
 
-![Status Report](https://media.discordapp.net/attachments/872241380527861794/894661200435097620/statusReportV3.png?width=274&height=437)
+![Status Report](https://cdn.discordapp.com/attachments/872241380527861794/894664243352313927/statusReportV3.jpeg)
 
-[Imagem em Tela Cheia](https://media.discordapp.net/attachments/872241380527861794/894661200435097620/statusReportV3.png?width=274&height=437)
+[Imagem em Tela Cheia](https://cdn.discordapp.com/attachments/872241380527861794/894664243352313927/statusReportV3.jpeg)
