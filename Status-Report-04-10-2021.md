@@ -2,7 +2,7 @@
 
 Data: 29/09/2021
 
-* Meio de Comunicação: Comunicação principal pelo Teams, lembretes e comunicações individuais realizadas pelo WhatsApp e reuniões utilizando Teams e Discord.
+Meio de Comunicação: Comunicação principal pelo Teams, lembretes e comunicações individuais realizadas pelo WhatsApp e reuniões utilizando Teams e Discord.
 
 
 * No dia 29/09/2021 os Gerentes realizaram a comunicação com o grupo de desenvolvedores através do Canal da Equipe 4 no Microsoft Teams com o objetivo de obter o Relatório Semanal (contendo o Modern Review, a informação de horas utilizadas na tarefa, a situação das entregas da semana e o feedback do professor).
