@@ -3,7 +3,7 @@
 ![StatusReport](https://cdn.discordapp.com/attachments/872241380527861794/899745165634334720/bbbbbbbbbbb.jpg)
 [Link para a Planilha Completa](https://docs.google.com/spreadsheets/d/1QQn0Lxk2vNc85pGu8y_QXuw9H8h1R0VL/edit#gid=1314970515)
 
-# Report Semandal da Comunicação
+# Report Semanal da Comunicação
 
 ![ReportComunicação](https://cdn.discordapp.com/attachments/872241380527861794/899741315833671690/unknown.png)
 
