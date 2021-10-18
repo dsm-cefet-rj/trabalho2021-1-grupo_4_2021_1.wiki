@@ -18,6 +18,8 @@ Referente ao Plano de Qualidade.
 
 ![Relatório comunicação](https://cdn.discordapp.com/attachments/872241380527861794/899740732418572308/unknown.png)
 
+[Imagem em Tela Cheia](https://cdn.discordapp.com/attachments/872241380527861794/899740732418572308/unknown.png)
+
 # Report Semanal da Qualidade
 
 Para proteger a imagem dos membros do Projeto GEPETO, estamos disponibilizando as "provas" da qualidade somente no Canal 4 do Microsoft Teams, canal referente ao projeto, os prints e/ou vídeos irão está registrados no chat da reunião da semana respectiva.
