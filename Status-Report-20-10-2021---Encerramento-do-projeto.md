@@ -3,8 +3,9 @@
 ![status report](https://cdn.discordapp.com/attachments/872241380527861794/902303080039731250/StatusReport6v2.png)
 
 # Change Request
+![change request](https://cdn.discordapp.com/attachments/872241380527861794/902304323080437801/unknown.png)
 
-# Termo de Encerrament
+# Termo de Encerramento
 O termo de encerramento do projeto pode ser acessado no link abaixo:
 
 [Relatório de Encerramento do Projeto](https://drive.google.com/file/d/1TEYkNftO6WkZXZ-7kQWBx8caI9Igp0eo/view?usp=sharing)
